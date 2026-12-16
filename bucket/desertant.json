@@ -1,0 +1,39 @@
+{
+  "version": "1.0.3",
+  "description": "Runs Desert Ant Labs on-device models from the terminal",
+  "homepage": "https://github.com/Desert-Ant-Labs/desert-ant-cli",
+  "license": "MIT",
+  "notes": [
+    "desertant needs the Microsoft Visual C++ Redistributable. Install it with `scoop bucket add extras`, then `scoop install extras/vcredist2022`, or `winget install Microsoft.VCRedist.2015+.x64`.",
+    "Run `da init` to pick a model for this machine."
+  ],
+  "suggest": {
+    "Microsoft Visual C++ Redistributable": "extras/vcredist2022"
+  },
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/Desert-Ant-Labs/desert-ant-cli/releases/download/v1.0.3/desertant-windows-x86_64.zip",
+      "hash": "6f7bfe384d101f9dbd22c61f8a81e37b506b25e2e2bd08304a04290ca3c0e65c"
+    }
+  },
+  "bin": [
+    "desertant.exe",
+    [
+      "desertant.exe",
+      "da"
+    ]
+  ],
+  "checkver": {
+    "github": "https://github.com/Desert-Ant-Labs/desert-ant-cli"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/Desert-Ant-Labs/desert-ant-cli/releases/download/v$version/desertant-windows-x86_64.zip"
+      }
+    },
+    "hash": {
+      "url": "$baseurl/checksums.txt"
+    }
+  }
+}
