@@ -1,5 +1,5 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "description": "Runs Desert Ant Labs on-device models from the terminal",
   "homepage": "https://github.com/Desert-Ant-Labs/desert-ant-cli",
   "license": "MIT",
@@ -12,8 +12,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Desert-Ant-Labs/desert-ant-cli/releases/download/v1.0.8/desertant-windows-x86_64.zip",
-      "hash": "4cf4ffd9dbfdea5f215add25431d690a1afa0d8bd040fa0e3db0cd354dcaf3b2"
+      "url": "https://github.com/Desert-Ant-Labs/desert-ant-cli/releases/download/v1.0.9/desertant-windows-x86_64.zip",
+      "hash": "47077299a1e33c8c8edffed2aec2350e87e85bfd698b033c40070400cedc0eed"
     }
   },
   "bin": [
