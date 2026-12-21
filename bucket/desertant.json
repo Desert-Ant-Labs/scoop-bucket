@@ -1,5 +1,5 @@
 {
-  "version": "1.1.4",
+  "version": "1.1.5",
   "description": "Run local LLMs and Desert Ant Labs on-device models on your machine",
   "homepage": "https://desertant.com",
   "license": {
@@ -15,8 +15,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Desert-Ant-Labs/desert-ant-cli/releases/download/v1.1.4/desertant-windows-x86_64.zip",
-      "hash": "29c9cef810f92120d3ad1a28cadd102fd8f68482896f7d2c8826ed2b0cb79fe1"
+      "url": "https://github.com/Desert-Ant-Labs/desert-ant-cli/releases/download/v1.1.5/desertant-windows-x86_64.zip",
+      "hash": "fbd7f4ac2c59a9209e061ca46d568156360cc9006927217ead14748d9d9f8305"
     }
   },
   "bin": [
